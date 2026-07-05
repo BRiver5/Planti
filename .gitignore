@@ -1,0 +1,27 @@
+# Frontend (Expo)
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+app/expo-env.d.ts
+app/*.tsbuildinfo
+app/ios/
+app/android/
+
+# Backend (FastAPI)
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/data/*.db
+backend/*.egg-info/
+
+# Env
+.env
+.env.local
+
+# Release builds (AAB, store assets)
+release/
+
+# OS
+.DS_Store
+Thumbs.db
